@@ -1,0 +1,1160 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A001 /* HabitTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001 /* HabitTrackerApp.swift */; };
+		A002 /* HabitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F002 /* HabitsView.swift */; };
+		A003 /* TodosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F003 /* TodosView.swift */; };
+		A004 /* WorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F004 /* WorkoutView.swift */; };
+		A005 /* DiaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F005 /* DiaryView.swift */; };
+		A006 /* Habit.swift in Sources */ = {isa = PBXBuildFile; fileRef = F006 /* Habit.swift */; };
+		A007 /* Todo.swift in Sources */ = {isa = PBXBuildFile; fileRef = F007 /* Todo.swift */; };
+		A008 /* Workout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F008 /* Workout.swift */; };
+		A009 /* Diary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F009 /* Diary.swift */; };
+		A010 /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F010 /* DataService.swift */; };
+		A011 /* HabitsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F011 /* HabitsViewModel.swift */; };
+		A012 /* TodosViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F012 /* TodosViewModel.swift */; };
+		A013 /* WorkoutViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F013 /* WorkoutViewModel.swift */; };
+		A014 /* DiaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F014 /* DiaryViewModel.swift */; };
+		A015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F015 /* Assets.xcassets */; };
+		A016 /* Gamification.swift in Sources */ = {isa = PBXBuildFile; fileRef = F016 /* Gamification.swift */; };
+		A017 /* Animations.swift in Sources */ = {isa = PBXBuildFile; fileRef = F017 /* Animations.swift */; };
+		A018 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F018 /* ProfileViewModel.swift */; };
+		A019 /* CommonViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F019 /* CommonViews.swift */; };
+		A020 /* GamificationViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F020 /* GamificationViews.swift */; };
+		A021 /* WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F021 /* WorkoutModels.swift */; };
+		A022 /* EarlyRisingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F022 /* EarlyRisingModels.swift */; };
+		A023 /* EmojiPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F023 /* EmojiPickerView.swift */; };
+		A026 /* SupportFeatures/StudySupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F026 /* SupportFeatures/StudySupportView.swift */; };
+		A027 /* SupportFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = F027 /* SupportFeatures.swift */; };
+		A027B /* StudySupportModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F027B /* StudySupportModels.swift */; };
+		A028 /* AICoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = F028 /* AICoach.swift */; };
+		A029 /* AICoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F029 /* AICoachView.swift */; };
+		A031 /* VoiceInputManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F031 /* VoiceInputManager.swift */; };
+		A032 /* VoiceInputComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F032 /* VoiceInputComponents.swift */; };
+		A033 /* SmartNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F033 /* SmartNotificationManager.swift */; };
+		A034 /* StampCardAndBadges.swift in Sources */ = {isa = PBXBuildFile; fileRef = F034 /* StampCardAndBadges.swift */; };
+		A035 /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F035 /* ReportView.swift */; };
+		A036 /* HabitTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = F036 /* HabitTemplates.swift */; };
+		A037 /* TemplateStoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F037 /* TemplateStoreView.swift */; };
+		A038 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F038 /* HealthKitManager.swift */; };
+		A039 /* FocusModeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F039 /* FocusModeViewModel.swift */; };
+		A040 /* FocusModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F040 /* FocusModeView.swift */; };
+		A041 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F041 /* HomeView.swift */; };
+		A042 /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F042 /* MoreView.swift */; };
+		A043 /* LegacyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F043 /* LegacyModels.swift */; };
+		A044 /* MigrationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F044 /* MigrationService.swift */; };
+		A045 /* Journal.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045 /* Journal.swift */; };
+		A046 /* QuickLinkModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F046 /* QuickLinkModels.swift */; };
+		A047 /* NewsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F047 /* NewsSheet.swift */; };
+		A048 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F048 /* CalendarService.swift */; };
+		A049 /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F049 /* GeminiService.swift */; };
+		A050 /* AIChat.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050 /* AIChat.swift */; };
+		A051 /* AIChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F051 /* AIChatViewModel.swift */; };
+		A052 /* AppIconGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F052 /* AppIconGenerator.swift */; };
+		A053 /* TodoPhotoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F053 /* TodoPhotoPicker.swift */; };
+		A054 /* MealViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F054 /* MealViewModel.swift */; };
+		A055 /* MealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F055 /* MealView.swift */; };
+		A056 /* SleepRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F056 /* SleepRecord.swift */; };
+		A057 /* SleepViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F057 /* SleepViewModel.swift */; };
+		A058 /* SleepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F058 /* SleepView.swift */; };
+		A059 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F059 /* KeychainService.swift */; };
+		A060 /* OnDeviceAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F060 /* OnDeviceAIService.swift */; };
+		A061 /* PackingList.swift in Sources */ = {isa = PBXBuildFile; fileRef = F061 /* PackingList.swift */; };
+		A062 /* PackingListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F062 /* PackingListViewModel.swift */; };
+		A063 /* PackingListsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F063 /* PackingListsView.swift */; };
+		A064 /* LifeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F064 /* LifeView.swift */; };
+		A065 /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F065 /* JournalView.swift */; };
+		A066 /* JournalViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F066 /* JournalViewModel.swift */; };
+		A100 /* DailyReflection.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100 /* DailyReflection.swift */; };
+		A101 /* DailyReflectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F101 /* DailyReflectionView.swift */; };
+		A102 /* WidgetDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F102 /* WidgetDataService.swift */; };
+		A104 /* NotificationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F104 /* NotificationSettings.swift */; };
+		A105 /* NotificationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F105 /* NotificationSettingsView.swift */; };
+		A200 /* HabitTrackerWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200 /* HabitTrackerWidgetBundle.swift */; };
+		A201 /* HabitsProgressWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F201 /* HabitsProgressWidget.swift */; };
+		A202 /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = F202 /* SharedSnapshot.swift */; };
+		A203 /* TodosWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F205 /* TodosWidget.swift */; };
+		A300 /* ExerciseLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F300 /* ExerciseLibrary.swift */; };
+		A301 /* FitnessProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F301 /* FitnessProfile.swift */; };
+		A302 /* ExerciseLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F302 /* ExerciseLibraryView.swift */; };
+		A303 /* RestTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F303 /* RestTimerView.swift */; };
+		A304 /* WorkoutMusicView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F304 /* WorkoutMusicView.swift */; };
+		A305 /* FitnessProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F305 /* FitnessProfileView.swift */; };
+		A306 /* WorkoutPlanBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F306 /* WorkoutPlanBuilderView.swift */; };
+		A307 /* GuidedWorkoutSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F307 /* GuidedWorkoutSessionView.swift */; };
+		A308 /* StrengthTrainingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F308 /* StrengthTrainingViews.swift */; };
+		A400 /* RunSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F400 /* RunSession.swift */; };
+		A401 /* RunTrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F401 /* RunTrackingService.swift */; };
+		A402 /* RunTrackerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F402 /* RunTrackerView.swift */; };
+		A403 /* RunHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F403 /* RunHistoryView.swift */; };
+		A404 /* GaitAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F404 /* GaitAnalyzer.swift */; };
+		A405 /* NeuralSkill.swift in Sources */ = {isa = PBXBuildFile; fileRef = F405 /* NeuralSkill.swift */; };
+		A406 /* SkillCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F406 /* SkillCatalog.swift */; };
+		A407 /* SkillTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F407 /* SkillTreeView.swift */; };
+		A408 /* SkillDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F408 /* SkillDetailView.swift */; };
+		A409 /* FitnessDashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F409 /* FitnessDashboard.swift */; };
+		A410 /* ScholarshipTodoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F410 /* ScholarshipTodoView.swift */; };
+		A500 /* KnowledgeBaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F500 /* KnowledgeBaseView.swift */; };
+		A501 /* KnowledgeQuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F501 /* KnowledgeQuizView.swift */; };
+		A502 /* QuickStretchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F502 /* QuickStretchView.swift */; };
+		A503 /* BathRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F503 /* BathRecord.swift */; };
+		A504 /* BathViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F504 /* BathViewModel.swift */; };
+		A505 /* BathView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F505 /* BathView.swift */; };
+		A507 /* BathRoutineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F507 /* BathRoutineView.swift */; };
+		A510 /* ScholarshipTodo.swift in Sources */ = {isa = PBXBuildFile; fileRef = F510 /* ScholarshipTodo.swift */; };
+		A511 /* CrossFeatureInsight.swift in Sources */ = {isa = PBXBuildFile; fileRef = F511 /* CrossFeatureInsight.swift */; };
+		A512 /* PianoPractice.swift in Sources */ = {isa = PBXBuildFile; fileRef = F512 /* PianoPractice.swift */; };
+		A513 /* RoadmapPhaseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F513 /* RoadmapPhaseConfig.swift */; };
+		A514 /* SleepPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = F514 /* SleepPreferences.swift */; };
+		A515 /* WorkoutTimerAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F515 /* WorkoutTimerAttributes.swift */; };
+		A516 /* GmailAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F516 /* GmailAuthService.swift */; };
+		A517 /* GmailTaskExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F517 /* GmailTaskExtractor.swift */; };
+		A518 /* PersonalizationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F518 /* PersonalizationEngine.swift */; };
+		A519 /* PianoPracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F519 /* PianoPracticeView.swift */; };
+		A520 /* RoadmapPhaseEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F520 /* RoadmapPhaseEditorSheet.swift */; };
+		A521 /* RunningRoadmapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F521 /* RunningRoadmapView.swift */; };
+		A522 /* SimpleStretchSetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F522 /* SimpleStretchSetView.swift */; };
+		A523 /* UnifiedActivityTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F523 /* UnifiedActivityTimelineView.swift */; };
+		A524 /* PremierLeagueNewsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F524 /* PremierLeagueNewsView.swift */; };
+		A525 /* HabitChainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F525 /* HabitChainView.swift */; };
+		A526 /* KnowledgeTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F526 /* KnowledgeTreeView.swift */; };
+		A506 /* StretchSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F506 /* StretchSessionView.swift */; };
+		AE001 /* HabitTrackerWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = P002 /* HabitTrackerWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB5BFA2F2F94D3AC0092A801 /* LLM in Frameworks */ = {isa = PBXBuildFile; productRef = PKGDEP001 /* LLM */; };
+		BBD334CC2F6C5B74002CF724 /* Gemini_Generated_Image_waqsjjwaqsjjwaqs.png in Resources */ = {isa = PBXBuildFile; fileRef = BBD334CB2F6C5B74002CF724 /* Gemini_Generated_Image_waqsjjwaqsjjwaqs.png */; };
+		A600 /* MangaReadingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F600 /* MangaReadingModels.swift */; };
+		A601 /* MangaReadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F601 /* MangaReadingView.swift */; };
+		A602 /* KeioSportsClubsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F602 /* KeioSportsClubsView.swift */; };
+		A603 /* MovieDiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F603 /* MovieDiscoveryView.swift */; };
+		A604 /* LiquidSelfView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F604 /* LiquidSelfView.swift */; };
+		A605 /* LifeTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F605 /* LifeTreeView.swift */; };
+		A606 /* LifeTreeNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F606 /* LifeTreeNode.swift */; };
+		A607 /* LiquidSelfModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F607 /* LiquidSelfModels.swift */; };
+		A608 /* MovieRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F608 /* MovieRecord.swift */; };
+		A609 /* RelationshipNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F609 /* RelationshipNode.swift */; };
+		A610 /* SecretZoneModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F610 /* SecretZoneModel.swift */; };
+		A611 /* SecretZoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F611 /* SecretZoneView.swift */; };
+		A612 /* SecretZoneAuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F612 /* SecretZoneAuthView.swift */; };
+		A613 /* RelationshipMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F613 /* RelationshipMapView.swift */; };
+		A614 /* MovieDiscoverySheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = F614 /* MovieDiscoverySheets.swift */; };
+		A615 /* LiquidSelfCheckInSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F615 /* LiquidSelfCheckInSheet.swift */; };
+		A616 /* LiquidSelfContextDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = F616 /* LiquidSelfContextDetail.swift */; };
+		A617 /* LiquidSelfContextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F617 /* LiquidSelfContextEditor.swift */; };
+		A618 /* LiquidSelfContextsEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F618 /* LiquidSelfContextsEditor.swift */; };
+		A619 /* LiquidSelfCoreValuesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F619 /* LiquidSelfCoreValuesSheet.swift */; };
+		A620 /* StudySupportModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F620 /* StudySupportModels.swift */; };
+		A621 /* TimetableImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F621 /* TimetableImporter.swift */; };
+		A622 /* SupportFeatures/SupportFeaturesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F622 /* SupportFeatures/SupportFeaturesView.swift */; };
+		A700 /* SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F700 /* SyncService.swift */; };
+		A701 /* WiFiSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F701 /* WiFiSyncService.swift */; };
+		A702 /* DocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F702 /* DocumentPicker.swift */; };
+		A703 /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F703 /* ActivityView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CIP001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = Prj /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T002;
+			remoteInfo = HabitTrackerWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CF001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AE001 /* HabitTrackerWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BBD1C6D02F96708100F99A60 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BBD334CB2F6C5B74002CF724 /* Gemini_Generated_Image_waqsjjwaqsjjwaqs.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Gemini_Generated_Image_waqsjjwaqsjjwaqs.png; sourceTree = "<group>"; };
+		F001 /* HabitTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitTrackerApp.swift; sourceTree = "<group>"; };
+		F002 /* HabitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsView.swift; sourceTree = "<group>"; };
+		F003 /* TodosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodosView.swift; sourceTree = "<group>"; };
+		F004 /* WorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutView.swift; sourceTree = "<group>"; };
+		F005 /* DiaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryView.swift; sourceTree = "<group>"; };
+		F006 /* Habit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Habit.swift; sourceTree = "<group>"; };
+		F007 /* Todo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Todo.swift; sourceTree = "<group>"; };
+		F008 /* Workout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workout.swift; sourceTree = "<group>"; };
+		F009 /* Diary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diary.swift; sourceTree = "<group>"; };
+		F010 /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+		F011 /* HabitsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsViewModel.swift; sourceTree = "<group>"; };
+		F012 /* TodosViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodosViewModel.swift; sourceTree = "<group>"; };
+		F013 /* WorkoutViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutViewModel.swift; sourceTree = "<group>"; };
+		F014 /* DiaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryViewModel.swift; sourceTree = "<group>"; };
+		F015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F016 /* Gamification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gamification.swift; sourceTree = "<group>"; };
+		F017 /* Animations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Animations.swift; sourceTree = "<group>"; };
+		F018 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		F019 /* CommonViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonViews.swift; sourceTree = "<group>"; };
+		F020 /* GamificationViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamificationViews.swift; sourceTree = "<group>"; };
+		F021 /* WorkoutModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutModels.swift; sourceTree = "<group>"; };
+		F022 /* EarlyRisingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarlyRisingModels.swift; sourceTree = "<group>"; };
+		F023 /* EmojiPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiPickerView.swift; sourceTree = "<group>"; };
+		F024 /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		F026 /* SupportFeatures/StudySupportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportFeatures/StudySupportView.swift; sourceTree = "<group>"; };
+		F027 /* SupportFeatures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportFeatures.swift; sourceTree = "<group>"; };
+		F027B /* StudySupportModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudySupportModels.swift; sourceTree = "<group>"; };
+		F028 /* AICoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICoach.swift; sourceTree = "<group>"; };
+		F029 /* AICoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICoachView.swift; sourceTree = "<group>"; };
+		F031 /* VoiceInputManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceInputManager.swift; sourceTree = "<group>"; };
+		F032 /* VoiceInputComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceInputComponents.swift; sourceTree = "<group>"; };
+		F033 /* SmartNotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartNotificationManager.swift; sourceTree = "<group>"; };
+		F034 /* StampCardAndBadges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StampCardAndBadges.swift; sourceTree = "<group>"; };
+		F035 /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
+		F036 /* HabitTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitTemplates.swift; sourceTree = "<group>"; };
+		F037 /* TemplateStoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateStoreView.swift; sourceTree = "<group>"; };
+		F038 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		F039 /* FocusModeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusModeViewModel.swift; sourceTree = "<group>"; };
+		F040 /* FocusModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusModeView.swift; sourceTree = "<group>"; };
+		F041 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F042 /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
+		F043 /* LegacyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyModels.swift; sourceTree = "<group>"; };
+		F044 /* MigrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MigrationService.swift; sourceTree = "<group>"; };
+		F045 /* Journal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Journal.swift; sourceTree = "<group>"; };
+		F046 /* QuickLinkModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickLinkModels.swift; sourceTree = "<group>"; };
+		F047 /* NewsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsSheet.swift; sourceTree = "<group>"; };
+		F048 /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarService.swift; sourceTree = "<group>"; };
+		F049 /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		F050 /* AIChat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIChat.swift; sourceTree = "<group>"; };
+		F051 /* AIChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIChatViewModel.swift; sourceTree = "<group>"; };
+		F052 /* AppIconGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconGenerator.swift; sourceTree = "<group>"; };
+		F053 /* TodoPhotoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoPhotoPicker.swift; sourceTree = "<group>"; };
+		F054 /* MealViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealViewModel.swift; sourceTree = "<group>"; };
+		F055 /* MealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealView.swift; sourceTree = "<group>"; };
+		F056 /* SleepRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepRecord.swift; sourceTree = "<group>"; };
+		F057 /* SleepViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepViewModel.swift; sourceTree = "<group>"; };
+		F058 /* SleepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepView.swift; sourceTree = "<group>"; };
+		F059 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		F060 /* OnDeviceAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceAIService.swift; sourceTree = "<group>"; };
+		F061 /* PackingList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingList.swift; sourceTree = "<group>"; };
+		F062 /* PackingListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingListViewModel.swift; sourceTree = "<group>"; };
+		F063 /* PackingListsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingListsView.swift; sourceTree = "<group>"; };
+		F064 /* LifeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeView.swift; sourceTree = "<group>"; };
+		F065 /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
+		F066 /* JournalViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalViewModel.swift; sourceTree = "<group>"; };
+		F100 /* DailyReflection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReflection.swift; sourceTree = "<group>"; };
+		F101 /* DailyReflectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReflectionView.swift; sourceTree = "<group>"; };
+		F102 /* WidgetDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetDataService.swift; sourceTree = "<group>"; };
+		F103 /* HabitTracker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HabitTracker.entitlements; sourceTree = "<group>"; };
+		F104 /* NotificationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSettings.swift; sourceTree = "<group>"; };
+		F105 /* NotificationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSettingsView.swift; sourceTree = "<group>"; };
+		F200 /* HabitTrackerWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitTrackerWidgetBundle.swift; sourceTree = "<group>"; };
+		F201 /* HabitsProgressWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsProgressWidget.swift; sourceTree = "<group>"; };
+		F202 /* SharedSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedSnapshot.swift; sourceTree = "<group>"; };
+		F203 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F204 /* HabitTrackerWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HabitTrackerWidget.entitlements; sourceTree = "<group>"; };
+		F205 /* TodosWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodosWidget.swift; sourceTree = "<group>"; };
+		F300 /* ExerciseLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLibrary.swift; sourceTree = "<group>"; };
+		F301 /* FitnessProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessProfile.swift; sourceTree = "<group>"; };
+		F302 /* ExerciseLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLibraryView.swift; sourceTree = "<group>"; };
+		F303 /* RestTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestTimerView.swift; sourceTree = "<group>"; };
+		F304 /* WorkoutMusicView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutMusicView.swift; sourceTree = "<group>"; };
+		F305 /* FitnessProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessProfileView.swift; sourceTree = "<group>"; };
+		F306 /* WorkoutPlanBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPlanBuilderView.swift; sourceTree = "<group>"; };
+		F307 /* GuidedWorkoutSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuidedWorkoutSessionView.swift; sourceTree = "<group>"; };
+		F308 /* StrengthTrainingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrengthTrainingViews.swift; sourceTree = "<group>"; };
+		F400 /* RunSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunSession.swift; sourceTree = "<group>"; };
+		F401 /* RunTrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunTrackingService.swift; sourceTree = "<group>"; };
+		F402 /* RunTrackerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunTrackerView.swift; sourceTree = "<group>"; };
+		F403 /* RunHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunHistoryView.swift; sourceTree = "<group>"; };
+		F404 /* GaitAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GaitAnalyzer.swift; sourceTree = "<group>"; };
+		F405 /* NeuralSkill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeuralSkill.swift; sourceTree = "<group>"; };
+		F406 /* SkillCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillCatalog.swift; sourceTree = "<group>"; };
+		F407 /* SkillTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillTreeView.swift; sourceTree = "<group>"; };
+		F408 /* SkillDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillDetailView.swift; sourceTree = "<group>"; };
+		F409 /* FitnessDashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessDashboard.swift; sourceTree = "<group>"; };
+		F410 /* ScholarshipTodoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScholarshipTodoView.swift; sourceTree = "<group>"; };
+		F500 /* KnowledgeBaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBaseView.swift; sourceTree = "<group>"; };
+		F501 /* KnowledgeQuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeQuizView.swift; sourceTree = "<group>"; };
+		F502 /* QuickStretchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickStretchView.swift; sourceTree = "<group>"; };
+		F503 /* BathRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BathRecord.swift; sourceTree = "<group>"; };
+		F504 /* BathViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BathViewModel.swift; sourceTree = "<group>"; };
+		F505 /* BathView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BathView.swift; sourceTree = "<group>"; };
+		F507 /* BathRoutineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BathRoutineView.swift; sourceTree = "<group>"; };
+		F510 /* ScholarshipTodo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScholarshipTodo.swift; sourceTree = "<group>"; };
+		F511 /* CrossFeatureInsight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrossFeatureInsight.swift; sourceTree = "<group>"; };
+		F512 /* PianoPractice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoPractice.swift; sourceTree = "<group>"; };
+		F513 /* RoadmapPhaseConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadmapPhaseConfig.swift; sourceTree = "<group>"; };
+		F514 /* SleepPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepPreferences.swift; sourceTree = "<group>"; };
+		F515 /* WorkoutTimerAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutTimerAttributes.swift; sourceTree = "<group>"; };
+		F516 /* GmailAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GmailAuthService.swift; sourceTree = "<group>"; };
+		F517 /* GmailTaskExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GmailTaskExtractor.swift; sourceTree = "<group>"; };
+		F518 /* PersonalizationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalizationEngine.swift; sourceTree = "<group>"; };
+		F519 /* PianoPracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoPracticeView.swift; sourceTree = "<group>"; };
+		F520 /* RoadmapPhaseEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadmapPhaseEditorSheet.swift; sourceTree = "<group>"; };
+		F521 /* RunningRoadmapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunningRoadmapView.swift; sourceTree = "<group>"; };
+		F522 /* SimpleStretchSetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleStretchSetView.swift; sourceTree = "<group>"; };
+		F523 /* UnifiedActivityTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedActivityTimelineView.swift; sourceTree = "<group>"; };
+		F524 /* PremierLeagueNewsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremierLeagueNewsView.swift; sourceTree = "<group>"; };
+		F525 /* HabitChainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitChainView.swift; sourceTree = "<group>"; };
+		F526 /* KnowledgeTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeTreeView.swift; sourceTree = "<group>"; };
+		F506 /* StretchSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StretchSessionView.swift; sourceTree = "<group>"; };
+		P001 /* HabitTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HabitTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P002 /* HabitTrackerWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HabitTrackerWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F600 /* MangaReadingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MangaReadingModels.swift; sourceTree = "<group>"; };
+		F601 /* MangaReadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MangaReadingView.swift; sourceTree = "<group>"; };
+		F602 /* KeioSportsClubsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeioSportsClubsView.swift; sourceTree = "<group>"; };
+		F603 /* MovieDiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDiscoveryView.swift; sourceTree = "<group>"; };
+		F604 /* LiquidSelfView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidSelfView.swift; sourceTree = "<group>"; };
+		F605 /* LifeTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTreeView.swift; sourceTree = "<group>"; };
+		F606 /* LifeTreeNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTreeNode.swift; sourceTree = "<group>"; };
+		F607 /* LiquidSelfModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidSelfModels.swift; sourceTree = "<group>"; };
+		F608 /* MovieRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieRecord.swift; sourceTree = "<group>"; };
+		F609 /* RelationshipNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelationshipNode.swift; sourceTree = "<group>"; };
+		F610 /* SecretZoneModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretZoneModel.swift; sourceTree = "<group>"; };
+		F611 /* SecretZoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretZoneView.swift; sourceTree = "<group>"; };
+		F612 /* SecretZoneAuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretZoneAuthView.swift; sourceTree = "<group>"; };
+		F613 /* RelationshipMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelationshipMapView.swift; sourceTree = "<group>"; };
+		F614 /* MovieDiscoverySheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDiscoverySheets.swift; sourceTree = "<group>"; };
+		F615 /* LiquidSelfCheckInSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidSelfCheckInSheet.swift; sourceTree = "<group>"; };
+		F616 /* LiquidSelfContextDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidSelfContextDetail.swift; sourceTree = "<group>"; };
+		F617 /* LiquidSelfContextEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidSelfContextEditor.swift; sourceTree = "<group>"; };
+		F618 /* LiquidSelfContextsEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidSelfContextsEditor.swift; sourceTree = "<group>"; };
+		F619 /* LiquidSelfCoreValuesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidSelfCoreValuesSheet.swift; sourceTree = "<group>"; };
+		F620 /* StudySupportModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudySupportModels.swift; sourceTree = "<group>"; };
+		F621 /* TimetableImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimetableImporter.swift; sourceTree = "<group>"; };
+		F622 /* SupportFeatures/SupportFeaturesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportFeatures/SupportFeaturesView.swift; sourceTree = "<group>"; };
+		F700 /* SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncService.swift; sourceTree = "<group>"; };
+		F701 /* WiFiSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiSyncService.swift; sourceTree = "<group>"; };
+		F702 /* DocumentPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPicker.swift; sourceTree = "<group>"; };
+		F703 /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB5BFA2F2F94D3AC0092A801 /* LLM in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G001 = {
+			isa = PBXGroup;
+			children = (
+				G002 /* HabitTracker */,
+				G100 /* HabitTrackerWidget */,
+				G003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G002 /* HabitTracker */ = {
+			isa = PBXGroup;
+			children = (
+				BBD1C6D02F96708100F99A60 /* Info.plist */,
+				F001 /* HabitTrackerApp.swift */,
+				G004 /* Models */,
+				G005 /* Views */,
+				G006 /* ViewModels */,
+				G007 /* Services */,
+				G008 /* Utils */,
+				G009 /* Components */,
+				F015 /* Assets.xcassets */,
+				F103 /* HabitTracker.entitlements */,
+				BBD334CB2F6C5B74002CF724 /* Gemini_Generated_Image_waqsjjwaqsjjwaqs.png */,
+			);
+			path = HabitTracker;
+			sourceTree = "<group>";
+		};
+		G003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P001 /* HabitTracker.app */,
+				P002 /* HabitTrackerWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F006 /* Habit.swift */,
+				F007 /* Todo.swift */,
+				F008 /* Workout.swift */,
+				F009 /* Diary.swift */,
+				F016 /* Gamification.swift */,
+				F021 /* WorkoutModels.swift */,
+				F022 /* EarlyRisingModels.swift */,
+				F027 /* SupportFeatures.swift */,
+				F028 /* AICoach.swift */,
+				F034 /* StampCardAndBadges.swift */,
+				F036 /* HabitTemplates.swift */,
+				F045 /* Journal.swift */,
+				F050 /* AIChat.swift */,
+				F031 /* VoiceInputManager.swift */,
+				F033 /* SmartNotificationManager.swift */,
+				F038 /* HealthKitManager.swift */,
+				F056 /* SleepRecord.swift */,
+				F061 /* PackingList.swift */,
+				F100 /* DailyReflection.swift */,
+				F300 /* ExerciseLibrary.swift */,
+				F301 /* FitnessProfile.swift */,
+				F027B /* StudySupportModels.swift */,
+				F046 /* QuickLinkModels.swift */,
+				F400 /* RunSession.swift */,
+				F405 /* NeuralSkill.swift */,
+				F406 /* SkillCatalog.swift */,
+				F510 /* ScholarshipTodo.swift */,
+				F511 /* CrossFeatureInsight.swift */,
+				F512 /* PianoPractice.swift */,
+				F513 /* RoadmapPhaseConfig.swift */,
+				F514 /* SleepPreferences.swift */,
+				F515 /* WorkoutTimerAttributes.swift */,
+				F503 /* BathRecord.swift */,
+				F600 /* MangaReadingModels.swift */,
+				F606 /* LifeTreeNode.swift */,
+				F607 /* LiquidSelfModels.swift */,
+				F608 /* MovieRecord.swift */,
+				F609 /* RelationshipNode.swift */,
+				F610 /* SecretZoneModel.swift */,
+				F620 /* StudySupportModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F002 /* HabitsView.swift */,
+				F003 /* TodosView.swift */,
+				F004 /* WorkoutView.swift */,
+				F005 /* DiaryView.swift */,
+				F017 /* Animations.swift */,
+				F019 /* CommonViews.swift */,
+				F020 /* GamificationViews.swift */,
+				F023 /* EmojiPickerView.swift */,
+				F026 /* SupportFeatures/StudySupportView.swift */,
+				F029 /* AICoachView.swift */,
+				F032 /* VoiceInputComponents.swift */,
+				F035 /* ReportView.swift */,
+				F037 /* TemplateStoreView.swift */,
+				F040 /* FocusModeView.swift */,
+				F041 /* HomeView.swift */,
+				F042 /* MoreView.swift */,
+				F053 /* TodoPhotoPicker.swift */,
+				F055 /* MealView.swift */,
+				F058 /* SleepView.swift */,
+				F063 /* PackingListsView.swift */,
+				F064 /* LifeView.swift */,
+				F302 /* ExerciseLibraryView.swift */,
+				F303 /* RestTimerView.swift */,
+				F304 /* WorkoutMusicView.swift */,
+				F305 /* FitnessProfileView.swift */,
+				F306 /* WorkoutPlanBuilderView.swift */,
+				F307 /* GuidedWorkoutSessionView.swift */,
+				F308 /* StrengthTrainingViews.swift */,
+				F101 /* DailyReflectionView.swift */,
+				F105 /* NotificationSettingsView.swift */,
+				F047 /* NewsSheet.swift */,
+				F065 /* JournalView.swift */,
+				F402 /* RunTrackerView.swift */,
+				F403 /* RunHistoryView.swift */,
+				F407 /* SkillTreeView.swift */,
+				F408 /* SkillDetailView.swift */,
+				F409 /* FitnessDashboard.swift */,
+				F410 /* ScholarshipTodoView.swift */,
+				F500 /* KnowledgeBaseView.swift */,
+				F501 /* KnowledgeQuizView.swift */,
+				F502 /* QuickStretchView.swift */,
+				F506 /* StretchSessionView.swift */,
+				F505 /* BathView.swift */,
+				F507 /* BathRoutineView.swift */,
+				F519 /* PianoPracticeView.swift */,
+				F520 /* RoadmapPhaseEditorSheet.swift */,
+				F521 /* RunningRoadmapView.swift */,
+				F522 /* SimpleStretchSetView.swift */,
+				F523 /* UnifiedActivityTimelineView.swift */,
+				F524 /* PremierLeagueNewsView.swift */,
+				F525 /* HabitChainView.swift */,
+				F526 /* KnowledgeTreeView.swift */,
+				F601 /* MangaReadingView.swift */,
+				F602 /* KeioSportsClubsView.swift */,
+				F603 /* MovieDiscoveryView.swift */,
+				F604 /* LiquidSelfView.swift */,
+				F605 /* LifeTreeView.swift */,
+				F611 /* SecretZoneView.swift */,
+				F612 /* SecretZoneAuthView.swift */,
+				F613 /* RelationshipMapView.swift */,
+				F614 /* MovieDiscoverySheets.swift */,
+				F615 /* LiquidSelfCheckInSheet.swift */,
+				F616 /* LiquidSelfContextDetail.swift */,
+				F617 /* LiquidSelfContextEditor.swift */,
+				F618 /* LiquidSelfContextsEditor.swift */,
+				F619 /* LiquidSelfCoreValuesSheet.swift */,
+				F622 /* SupportFeatures/SupportFeaturesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G006 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F011 /* HabitsViewModel.swift */,
+				F012 /* TodosViewModel.swift */,
+				F013 /* WorkoutViewModel.swift */,
+				F014 /* DiaryViewModel.swift */,
+				F018 /* ProfileViewModel.swift */,
+				F039 /* FocusModeViewModel.swift */,
+				F051 /* AIChatViewModel.swift */,
+				F054 /* MealViewModel.swift */,
+				F057 /* SleepViewModel.swift */,
+				F062 /* PackingListViewModel.swift */,
+				F066 /* JournalViewModel.swift */,
+				F504 /* BathViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		G007 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F010 /* DataService.swift */,
+				F043 /* LegacyModels.swift */,
+				F044 /* MigrationService.swift */,
+				F048 /* CalendarService.swift */,
+				F049 /* GeminiService.swift */,
+				F059 /* KeychainService.swift */,
+				F060 /* OnDeviceAIService.swift */,
+				F102 /* WidgetDataService.swift */,
+				F104 /* NotificationSettings.swift */,
+				F401 /* RunTrackingService.swift */,
+				F404 /* GaitAnalyzer.swift */,
+				F516 /* GmailAuthService.swift */,
+				F517 /* GmailTaskExtractor.swift */,
+				F518 /* PersonalizationEngine.swift */,
+				F700 /* SyncService.swift */,
+				F701 /* WiFiSyncService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G008 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				F024 /* ThemeManager.swift */,
+				F052 /* AppIconGenerator.swift */,
+				F621 /* TimetableImporter.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		G009 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F702 /* DocumentPicker.swift */,
+				F703 /* ActivityView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G100 /* HabitTrackerWidget */ = {
+			isa = PBXGroup;
+			children = (
+				F200 /* HabitTrackerWidgetBundle.swift */,
+				F201 /* HabitsProgressWidget.swift */,
+				F205 /* TodosWidget.swift */,
+				F202 /* SharedSnapshot.swift */,
+				F203 /* Info.plist */,
+				F204 /* HabitTrackerWidget.entitlements */,
+			);
+			path = HabitTrackerWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T001 /* HabitTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C001 /* Build configuration list for PBXNativeTarget "HabitTracker" */;
+			buildPhases = (
+				S001 /* Sources */,
+				B001 /* Frameworks */,
+				R001 /* Resources */,
+				CF001 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD001 /* PBXTargetDependency */,
+			);
+			name = HabitTracker;
+			packageProductDependencies = (
+				PKGDEP001 /* LLM */,
+			);
+			productName = HabitTracker;
+			productReference = P001 /* HabitTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T002 /* HabitTrackerWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C003 /* Build configuration list for PBXNativeTarget "HabitTrackerWidgetExtension" */;
+			buildPhases = (
+				S002 /* Sources */,
+				B002 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HabitTrackerWidgetExtension;
+			productName = HabitTrackerWidgetExtension;
+			productReference = P002 /* HabitTrackerWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		Prj /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2640;
+			};
+			buildConfigurationList = C002 /* Build configuration list for PBXProject "HabitTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ja,
+			);
+			mainGroup = G001;
+			packageReferences = (
+				PKG001 /* XCRemoteSwiftPackageReference "LLM.swift" */,
+			);
+			productRefGroup = G003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T001 /* HabitTracker */,
+				T002 /* HabitTrackerWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBD334CC2F6C5B74002CF724 /* Gemini_Generated_Image_waqsjjwaqsjjwaqs.png in Resources */,
+				A015 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A001 /* HabitTrackerApp.swift in Sources */,
+				A002 /* HabitsView.swift in Sources */,
+				A003 /* TodosView.swift in Sources */,
+				A004 /* WorkoutView.swift in Sources */,
+				A005 /* DiaryView.swift in Sources */,
+				A006 /* Habit.swift in Sources */,
+				A007 /* Todo.swift in Sources */,
+				A008 /* Workout.swift in Sources */,
+				A009 /* Diary.swift in Sources */,
+				A010 /* DataService.swift in Sources */,
+				A011 /* HabitsViewModel.swift in Sources */,
+				A012 /* TodosViewModel.swift in Sources */,
+				A013 /* WorkoutViewModel.swift in Sources */,
+				A014 /* DiaryViewModel.swift in Sources */,
+				A016 /* Gamification.swift in Sources */,
+				A017 /* Animations.swift in Sources */,
+				A018 /* ProfileViewModel.swift in Sources */,
+				A019 /* CommonViews.swift in Sources */,
+				A020 /* GamificationViews.swift in Sources */,
+				A021 /* WorkoutModels.swift in Sources */,
+				A022 /* EarlyRisingModels.swift in Sources */,
+				A023 /* EmojiPickerView.swift in Sources */,
+				A026 /* SupportFeatures/StudySupportView.swift in Sources */,
+				A027B /* StudySupportModels.swift in Sources */,
+				A027 /* SupportFeatures.swift in Sources */,
+				A028 /* AICoach.swift in Sources */,
+				A029 /* AICoachView.swift in Sources */,
+				A031 /* VoiceInputManager.swift in Sources */,
+				A032 /* VoiceInputComponents.swift in Sources */,
+				A033 /* SmartNotificationManager.swift in Sources */,
+				A034 /* StampCardAndBadges.swift in Sources */,
+				A035 /* ReportView.swift in Sources */,
+				A036 /* HabitTemplates.swift in Sources */,
+				A037 /* TemplateStoreView.swift in Sources */,
+				A038 /* HealthKitManager.swift in Sources */,
+				A039 /* FocusModeViewModel.swift in Sources */,
+				A040 /* FocusModeView.swift in Sources */,
+				A041 /* HomeView.swift in Sources */,
+				A042 /* MoreView.swift in Sources */,
+				A043 /* LegacyModels.swift in Sources */,
+				A044 /* MigrationService.swift in Sources */,
+				A045 /* Journal.swift in Sources */,
+				A048 /* CalendarService.swift in Sources */,
+				A049 /* GeminiService.swift in Sources */,
+				A059 /* KeychainService.swift in Sources */,
+				A060 /* OnDeviceAIService.swift in Sources */,
+				A050 /* AIChat.swift in Sources */,
+				A051 /* AIChatViewModel.swift in Sources */,
+				A052 /* AppIconGenerator.swift in Sources */,
+				A053 /* TodoPhotoPicker.swift in Sources */,
+				A054 /* MealViewModel.swift in Sources */,
+				A055 /* MealView.swift in Sources */,
+				A056 /* SleepRecord.swift in Sources */,
+				A057 /* SleepViewModel.swift in Sources */,
+				A058 /* SleepView.swift in Sources */,
+				A061 /* PackingList.swift in Sources */,
+				A062 /* PackingListViewModel.swift in Sources */,
+				A063 /* PackingListsView.swift in Sources */,
+				A064 /* LifeView.swift in Sources */,
+				A300 /* ExerciseLibrary.swift in Sources */,
+				A301 /* FitnessProfile.swift in Sources */,
+				A302 /* ExerciseLibraryView.swift in Sources */,
+				A303 /* RestTimerView.swift in Sources */,
+				A304 /* WorkoutMusicView.swift in Sources */,
+				A305 /* FitnessProfileView.swift in Sources */,
+				A306 /* WorkoutPlanBuilderView.swift in Sources */,
+				A307 /* GuidedWorkoutSessionView.swift in Sources */,
+				A308 /* StrengthTrainingViews.swift in Sources */,
+				A100 /* DailyReflection.swift in Sources */,
+				A101 /* DailyReflectionView.swift in Sources */,
+				A102 /* WidgetDataService.swift in Sources */,
+				A104 /* NotificationSettings.swift in Sources */,
+				A105 /* NotificationSettingsView.swift in Sources */,
+				A046 /* QuickLinkModels.swift in Sources */,
+				A047 /* NewsSheet.swift in Sources */,
+				A065 /* JournalView.swift in Sources */,
+				A066 /* JournalViewModel.swift in Sources */,
+				A506 /* StretchSessionView.swift in Sources */,
+				A503 /* BathRecord.swift in Sources */,
+				A504 /* BathViewModel.swift in Sources */,
+				A505 /* BathView.swift in Sources */,
+				A507 /* BathRoutineView.swift in Sources */,
+				A510 /* ScholarshipTodo.swift in Sources */,
+				A511 /* CrossFeatureInsight.swift in Sources */,
+				A512 /* PianoPractice.swift in Sources */,
+				A513 /* RoadmapPhaseConfig.swift in Sources */,
+				A514 /* SleepPreferences.swift in Sources */,
+				A515 /* WorkoutTimerAttributes.swift in Sources */,
+				A516 /* GmailAuthService.swift in Sources */,
+				A517 /* GmailTaskExtractor.swift in Sources */,
+				A518 /* PersonalizationEngine.swift in Sources */,
+				A519 /* PianoPracticeView.swift in Sources */,
+				A520 /* RoadmapPhaseEditorSheet.swift in Sources */,
+				A521 /* RunningRoadmapView.swift in Sources */,
+				A522 /* SimpleStretchSetView.swift in Sources */,
+				A523 /* UnifiedActivityTimelineView.swift in Sources */,
+				A524 /* PremierLeagueNewsView.swift in Sources */,
+				A525 /* HabitChainView.swift in Sources */,
+				A526 /* KnowledgeTreeView.swift in Sources */,
+				A400 /* RunSession.swift in Sources */,
+				A401 /* RunTrackingService.swift in Sources */,
+				A402 /* RunTrackerView.swift in Sources */,
+				A403 /* RunHistoryView.swift in Sources */,
+				A404 /* GaitAnalyzer.swift in Sources */,
+				A405 /* NeuralSkill.swift in Sources */,
+				A406 /* SkillCatalog.swift in Sources */,
+				A407 /* SkillTreeView.swift in Sources */,
+				A408 /* SkillDetailView.swift in Sources */,
+				A409 /* FitnessDashboard.swift in Sources */,
+				A410 /* ScholarshipTodoView.swift in Sources */,
+				A500 /* KnowledgeBaseView.swift in Sources */,
+				A501 /* KnowledgeQuizView.swift in Sources */,
+				A502 /* QuickStretchView.swift in Sources */,
+				A600 /* MangaReadingModels.swift in Sources */,
+				A601 /* MangaReadingView.swift in Sources */,
+				A602 /* KeioSportsClubsView.swift in Sources */,
+				A603 /* MovieDiscoveryView.swift in Sources */,
+				A604 /* LiquidSelfView.swift in Sources */,
+				A605 /* LifeTreeView.swift in Sources */,
+				A606 /* LifeTreeNode.swift in Sources */,
+				A607 /* LiquidSelfModels.swift in Sources */,
+				A608 /* MovieRecord.swift in Sources */,
+				A609 /* RelationshipNode.swift in Sources */,
+				A610 /* SecretZoneModel.swift in Sources */,
+				A611 /* SecretZoneView.swift in Sources */,
+				A612 /* SecretZoneAuthView.swift in Sources */,
+				A613 /* RelationshipMapView.swift in Sources */,
+				A614 /* MovieDiscoverySheets.swift in Sources */,
+				A615 /* LiquidSelfCheckInSheet.swift in Sources */,
+				A616 /* LiquidSelfContextDetail.swift in Sources */,
+				A617 /* LiquidSelfContextEditor.swift in Sources */,
+				A618 /* LiquidSelfContextsEditor.swift in Sources */,
+				A619 /* LiquidSelfCoreValuesSheet.swift in Sources */,
+				A620 /* StudySupportModels.swift in Sources */,
+				A621 /* TimetableImporter.swift in Sources */,
+				A622 /* SupportFeatures/SupportFeaturesView.swift in Sources */,
+				A700 /* SyncService.swift in Sources */,
+				A701 /* WiFiSyncService.swift in Sources */,
+				A702 /* DocumentPicker.swift in Sources */,
+				A703 /* ActivityView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A200 /* HabitTrackerWidgetBundle.swift in Sources */,
+				A201 /* HabitsProgressWidget.swift in Sources */,
+				A203 /* TodosWidget.swift in Sources */,
+				A202 /* SharedSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TD001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T002 /* HabitTrackerWidgetExtension */;
+			targetProxy = CIP001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BD01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HabitTracker/HabitTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 2B26KJUA65;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HabitTracker/Info.plist;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "TODOや習慣をiPhoneカレンダーに追加するために使用します";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "TODOや習慣をiPhoneカレンダーに追加するために使用します";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "歩数・心拍・ワークアウトなどの健康データを読み取り、ランニングや運動記録の分析に使用します";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "ランニングなどのワークアウトと走行ルートをヘルスケアに保存するために使用します";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "ランニング中のルートを記録するために位置情報を使用します。バックグラウンドでも走行距離・速度の計測を継続します";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "ランニング中のルート・距離・ペースを正確に記録するために位置情報を使用します";
+				INFOPLIST_KEY_NSMotionUsageDescription = "歩数・ケイデンスの計測のためにモーションデータを使用します";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "振り返り画像を写真に保存するために使用します";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "保存した振り返り画像を写真アプリで確認するために使用します";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitlife.HabitTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BP01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2B26KJUA65;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BP02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2B26KJUA65;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BR01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HabitTracker/HabitTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 2B26KJUA65;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HabitTracker/Info.plist;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "TODOや習慣をiPhoneカレンダーに追加するために使用します";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "TODOや習慣をiPhoneカレンダーに追加するために使用します";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "歩数・心拍・ワークアウトなどの健康データを読み取り、ランニングや運動記録の分析に使用します";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "ランニングなどのワークアウトと走行ルートをヘルスケアに保存するために使用します";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "ランニング中のルートを記録するために位置情報を使用します。バックグラウンドでも走行距離・速度の計測を継続します";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "ランニング中のルート・距離・ペースを正確に記録するために位置情報を使用します";
+				INFOPLIST_KEY_NSMotionUsageDescription = "歩数・ケイデンスの計測のためにモーションデータを使用します";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "振り返り画像を写真に保存するために使用します";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "保存した振り返り画像を写真アプリで確認するために使用します";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitlife.HabitTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BWD01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HabitTrackerWidget/HabitTrackerWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2B26KJUA65;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HabitTrackerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "HabitTracker Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitlife.HabitTracker.HabitTrackerWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BWR01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HabitTrackerWidget/HabitTrackerWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2B26KJUA65;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HabitTrackerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "HabitTracker Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitlife.HabitTracker.HabitTrackerWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C001 /* Build configuration list for PBXNativeTarget "HabitTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD01 /* Debug */,
+				BR01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C002 /* Build configuration list for PBXProject "HabitTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BP01 /* Debug */,
+				BP02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C003 /* Build configuration list for PBXNativeTarget "HabitTrackerWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BWD01 /* Debug */,
+				BWR01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		PKG001 /* XCRemoteSwiftPackageReference "LLM.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/eastriverlee/LLM.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		PKGDEP001 /* LLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = PKG001 /* XCRemoteSwiftPackageReference "LLM.swift" */;
+			productName = LLM;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = Prj /* Project object */;
+}

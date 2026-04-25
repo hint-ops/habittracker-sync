@@ -1,0 +1,29 @@
+{
+  "habittracker-default": {
+    "version": 2,
+    "exportedAt": "2026-04-25T07:18:24.838Z",
+    "source": "web",
+    "habits": [
+      {
+        "id": "550e8400-e29b-41d4-a716-446655440000",
+        "name": "Test Habit",
+        "emoji": "🧘",
+        "category": "Health",
+        "targetDays": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "records": [],
+    "todos": [],
+    "diary": [],
+    "profile": {
+      "name": "User",
+      "emoji": "👤",
+      "tagline": "",
+      "xp": 0
+    }
+  }
+}
